@@ -1,1 +1,1 @@
-# SmartContactManager_SQLite
+# SmartContactManager
